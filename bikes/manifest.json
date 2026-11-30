@@ -1,0 +1,90 @@
+{
+  "source_url": "https://wp.monoral.jp/spec/bikes/",
+  "copied_at": "2026-11-30T14:04:49.685208+09:00",
+  "files": [
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/AR.png",
+      "file": "AR.png",
+      "downloaded": true,
+      "bytes": 79870,
+      "sha256": "c52901322027fc9a4c020f7a98a4b621f6b8143e57577e5b9c66636ec3effcc3"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/rear_axle.png",
+      "file": "rear_axle.png",
+      "downloaded": true,
+      "bytes": 43458,
+      "sha256": "6d9a492c9886cf2eb003e951d07419f6238b1972a86415e7239c9db7a36d84c5"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/front_axle.png",
+      "file": "front_axle.png",
+      "downloaded": true,
+      "bytes": 70733,
+      "sha256": "fd16703738df411f293c4fcf1f04abae4f3ba933399842d6104fe4567d1bb710"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/card.pdf",
+      "file": "card.pdf",
+      "downloaded": true,
+      "bytes": 129602,
+      "sha256": "3ec6799f9f5b9ad76f4e2bbbaca588551e1607800a76395c46e1215dfbc54070"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/card.png",
+      "file": "card.png",
+      "downloaded": true,
+      "bytes": 434693,
+      "sha256": "c1b274ae0332171096ddc78a74c6ad9c293155f154e874b85837d3e2f253006b"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/AR_cable.png",
+      "file": "AR_cable.png",
+      "downloaded": true,
+      "bytes": 300339,
+      "sha256": "b876d5210520bf9a0dcde1b1398b4c42b463c975215d6c48ac9b897f3ae3619f"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/GH532.jpg",
+      "file": "GH532.jpg",
+      "downloaded": true,
+      "bytes": 76841,
+      "sha256": "e10a750a89cf2154d7f3c1a122d7c9bae133ad3d478754c8f85b0197fce9608b"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/plug.jpg",
+      "file": "plug.jpg",
+      "downloaded": true,
+      "bytes": 32584,
+      "sha256": "48e4016cd77d46898853cd4671bb633b89a276fd9508a85b2fbf581fa4c08c56"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/AR_fork.png",
+      "file": "AR_fork.png",
+      "downloaded": true,
+      "bytes": 117704,
+      "sha256": "21f1db032490c2090522c1105922f07849ac75d394e772842a80688cb513f2c6"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/GR.png",
+      "file": "GR.png",
+      "downloaded": true,
+      "bytes": 115649,
+      "sha256": "12613b69a1d42b148d0bf8fc83724ac5c5fd613118ac27f92dc5e64a5ea5a21a"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/GR_cable.png",
+      "file": "GR_cable.png",
+      "downloaded": true,
+      "bytes": 584084,
+      "sha256": "4e4e6339b6305ab2f7b72880115d99bc0ab7e507e91f815c90d373a8ed02835c"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/bikes/TA.png",
+      "file": "TA.png",
+      "downloaded": true,
+      "bytes": 103840,
+      "sha256": "627b560d6a8a878af710f440351dc3c251fb7eca638767764ccb70a7d1d71c26"
+    }
+  ]
+}

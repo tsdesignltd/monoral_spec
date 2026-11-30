@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0 24px 48px; font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Noto Sans JP", sans-serif; color: #202923; background: #fafbf8; }
+.site-header { margin: 0 -24px 32px; padding: 22px 32px 0; background: #203c30; color: white; }
+.brand { margin: 0 0 6px; font-size: 20px; font-weight: 750; letter-spacing: .08em; }
+.site-subtitle { margin: 0 0 22px; font-size: 13px; color: #c9d8ce; }
+.category-nav { display: flex; gap: 8px; }
+.category-nav a { display: block; padding: 13px 30px; text-decoration: none; color: #d7e4da; border-radius: 8px 8px 0 0; font-weight: 650; }
+.category-nav a:hover { background: #355343; color: white; }
+.category-nav a[aria-current="page"] { background: #fafbf8; color: #203c30; }
+h1 { font-size: clamp(22px, 3vw, 32px); }
+h2 { font-size: 20px; }
+a { color: #236046; overflow-wrap: anywhere; }
+.table-scroll { overflow-x: auto; margin: 24px 0; border: 1px solid #d5ddd3; border-radius: 8px; background: white; }
+table { min-width: 1024px; border-collapse: collapse; border: 0; }
+td { padding: 15px; border: 1px solid #dce2d8; }
+td[bgcolor] { background: #e7ecdf; }
+img { max-width: 100%; height: auto; }
+@media (max-width: 600px) { body { padding: 0 16px 32px; } .site-header { margin: 0 -16px 24px; padding: 20px 20px 0; } .category-nav a { padding: 12px 24px; } }

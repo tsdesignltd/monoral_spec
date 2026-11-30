@@ -1,0 +1,83 @@
+{
+  "source_url": "https://wp.monoral.jp/spec/",
+  "copied_at": "2026-11-30T14:03:33.716939+09:00",
+  "description": "量産工場共有資料。source.htmlは元ページ、index.htmlはローカル閲覧用。ページ本文の配送先・連絡先を含む。",
+  "files": [
+    {
+      "url": "https://wp.monoral.jp/spec/MT0110_WFS/B0B6P2M12Y.MAIN.jpg",
+      "file": "MT0110_WFS/B0B6P2M12Y.MAIN.jpg",
+      "downloaded": true,
+      "bytes": 24252,
+      "sha256": "c563f599599bfcf892c149acdac78f93f000b421d7ca7274b17d3dbe1d4bc55d"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/MT0110_WFS/wireframesolid_manual2.pdf",
+      "file": "MT0110_WFS/wireframesolid_manual2.pdf",
+      "downloaded": true,
+      "bytes": 538393,
+      "sha256": "ff9d46371dfbbd2f485382d12307a768dced7551f8fd3b6a61ad2deae32cd49a"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/CR01_CRchair_ivory/1.MANUAL_CR_p2.ai",
+      "file": "CR01_CRchair_ivory/1.MANUAL_CR_p2.ai",
+      "downloaded": false,
+      "error": "curl: (56) The requested URL returned error: 404"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/MT0110_WFS/wireflamesolid_tag_240314OL.ai",
+      "file": "MT0110_WFS/wireflamesolid_tag_240314OL.ai",
+      "downloaded": true,
+      "bytes": 557223,
+      "sha256": "072d49bf316fb15237d5c6328515e7bf0016d9609d8c079fe46611c3f5ef2a6d"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/MT0110_WFS/wfs_bag_print_220713_2.pdf",
+      "file": "MT0110_WFS/wfs_bag_print_220713_2.pdf",
+      "downloaded": true,
+      "bytes": 1507308,
+      "sha256": "445a1b39364715807dd3b98d32ee48137b6c94d751a167b3d181078f5f40fe2b"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/MT0110_WFS/wfs_bag_print.ai",
+      "file": "MT0110_WFS/wfs_bag_print.ai",
+      "downloaded": true,
+      "bytes": 1214620,
+      "sha256": "1bc1dd8ec513caf669d815e3019f92479eefc857ce30c7451534373c93da881d"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/MT-0118_WFSL/monoral-3-long.jpg",
+      "file": "MT-0118_WFSL/monoral-3-long.jpg",
+      "downloaded": true,
+      "bytes": 11209,
+      "sha256": "f505b057b8bc6e59e7e76072945d16e5a6c942c1ef07040ffe0dc36fbd1f0e2c"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/MT-0118_WFSL/wireframesolidLARGE_manual.pdf",
+      "file": "MT-0118_WFSL/wireframesolidLARGE_manual.pdf",
+      "downloaded": true,
+      "bytes": 675801,
+      "sha256": "5ff57421188f32d45e2f044d18310869854016251fc63e81f529f9e2ece43410"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/MT-0118_WFSL/wireflamesolidLARGE_tag_240314OL.ai",
+      "file": "MT-0118_WFSL/wireflamesolidLARGE_tag_240314OL.ai",
+      "downloaded": true,
+      "bytes": 1495184,
+      "sha256": "2bfb649b502fb955402624cc24d8e60028d436103090a02243920fe683a8a88d"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/MT-0118_WFSL/wfs_bagL_print_230706.pdf",
+      "file": "MT-0118_WFSL/wfs_bagL_print_230706.pdf",
+      "downloaded": true,
+      "bytes": 606728,
+      "sha256": "3cbd6a26bde1dec8d85a7a446b8ca0d406166b318fc01844d2f96473bd78c3d0"
+    },
+    {
+      "url": "https://wp.monoral.jp/spec/MT-0118_WFSL/wfsL_bag_print.ai",
+      "file": "MT-0118_WFSL/wfsL_bag_print.ai",
+      "downloaded": true,
+      "bytes": 1223937,
+      "sha256": "11243369cf5a38e9a61a5fa61149383460973716120034259cd7fc291af00613"
+    }
+  ]
+}
